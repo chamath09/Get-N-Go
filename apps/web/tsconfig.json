@@ -1,0 +1,20 @@
+{
+  "extends": "../../packages/config/tsconfig.base.json",
+  "include": ["src/**/*.ts", "src/**/*.tsx", "vite.config.ts", "eslint.config.js"],
+  "compilerOptions": {
+    "ignoreDeprecations": "5.0",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@/components/ui": ["../../packages/ui/src/index.ts"],
+      "@/components/ui/*": ["../../packages/ui/src/*"],
+      "@/hooks/use-mobile": ["../../packages/ui/src/hooks/use-mobile.tsx"],
+      "@/lib/utils": ["../../packages/utils/src/index.ts"],
+      "@repo/ui": ["../../packages/ui/src/index.ts"],
+      "@repo/ui/*": ["../../packages/ui/src/*"],
+      "@repo/utils": ["../../packages/utils/src/index.ts"],
+      "@repo/types": ["../../packages/types/src/index.ts"],
+      "@repo/validation": ["../../packages/validation/src/index.ts"]
+    }
+  }
+}

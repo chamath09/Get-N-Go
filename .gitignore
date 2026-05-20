@@ -1,0 +1,12 @@
+node_modules
+.turbo
+dist
+.output
+.vite
+.next
+coverage
+*.local
+*.env
+*.env.*
+coverage
+*.log

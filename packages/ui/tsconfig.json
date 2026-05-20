@@ -1,0 +1,15 @@
+{
+  "extends": "../config/tsconfig.base.json",
+  "include": ["src/**/*.ts", "src/**/*.tsx"],
+  "compilerOptions": {
+    "ignoreDeprecations": "5.0",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@/components/ui": ["./src/index.ts"],
+      "@/components/ui/*": ["./src/*"],
+      "@/lib/utils": ["../utils/src/index.ts"],
+      "@/hooks/use-mobile": ["./src/hooks/use-mobile.tsx"]
+    }
+  }
+}

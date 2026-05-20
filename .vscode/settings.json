@@ -1,0 +1,23 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "New-Item": true,
+        "Out-Null": true,
+        "Move-Item": true,
+        "/^pnpm install$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^pnpm --filter @repo/ui exec tsc -p tsconfig\\.json --noEmit; pnpm --filter @repo/web exec tsc -p tsconfig\\.json --noEmit$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^Set-Location packages\\\\ui; pnpm exec tsc -p tsconfig\\.json --noEmit; Set-Location \\.\\.\\\\\\.\\.\\\\apps\\\\web; pnpm exec tsc -p tsconfig\\.json --noEmit$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^Set-Location C:\\\\Users\\\\chama\\\\Desktop\\\\Travel\\\\packages\\\\ui; pnpm exec tsc -p tsconfig\\.json --noEmit; Set-Location C:\\\\Users\\\\chama\\\\Desktop\\\\Travel\\\\apps\\\\web; pnpm exec tsc -p tsconfig\\.json --noEmit$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}

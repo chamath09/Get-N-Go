@@ -1,0 +1,21 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "globalEnv": ["PORT", "NEXT_PUBLIC_API_URL", "NEXT_PUBLIC_APP_URL", "ADMIN_PORT", "API_PORT"],
+  "globalDependencies": [".env", ".env.*", "apps/**/.env", "apps/**/.env.*", "packages/**/.env", "packages/**/.env.*"],
+  "tasks": {
+    "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**", ".next/**", ".output/**", ".vite/**"]
+    },
+    "lint": {
+      "dependsOn": ["^lint"]
+    },
+    "typecheck": {
+      "dependsOn": ["^typecheck"]
+    }
+  }
+}

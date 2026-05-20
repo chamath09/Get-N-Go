@@ -1,0 +1,5 @@
+{
+  "name": "@repo/api-client",
+  "private": true,
+  "type": "module"
+}
